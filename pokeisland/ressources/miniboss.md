@@ -1,6 +1,6 @@
 ---
 description: >-
-  Des Pokémon Boss apparaissent près de toi, dans dix raretés. Bats-les — et
+  Des Pokémon Boss apparaissent près de toi, dans huit raretés. Bats-les — et
   depuis peu, tente même de les capturer.
 icon: skull
 ---
@@ -15,22 +15,22 @@ Des **Pokémon Boss** apparaissent aléatoirement à proximité des joueurs. Tu 
 
 ***
 
-## Les dix raretés
+## Les huit raretés
 
 | Rareté | Chance d'apparition | Niveau |
 | ------------------- | ------------------: | ------ |
-| **Commun** | 22,5 % | 60 |
-| **Éclipse** | 19,9 % | 100 |
-| **Halloween** | 19,9 % | 100 |
-| **Rare** | 12,9 % | 100 |
-| **Rare Méga** | 7,1 % | 100 |
-| **Dynamax** | 5,8 % | 100 |
-| **Téracristal** | 4,8 % | 100 |
-| **Motisma** | 3,2 % | 100 |
-| **Légendaire** | 2,6 % | 100 |
-| **Légendaire Méga** | 1,3 % | 100 |
+| **Commun** | 37,4 % | 60 |
+| **Rare** | 21,4 % | 100 |
+| **Rare Méga** | 11,8 % | 100 |
+| **Dynamax** | 9,6 % | 100 |
+| **Téracristal** | 8,0 % | 100 |
+| **Motisma** | 5,3 % | 100 |
+| **Légendaire** | 4,3 % | 100 |
+| **Légendaire Méga** | 2,1 % | 100 |
 
-Les boss **Éclipse** sont les 20 [Pokémon Éclipse](../../cobblemon/pokemon/eclipse-2026.md) de la saison, d'Arcanin à Giratina. Les boss **Halloween** sont les 16 [Pokémon d'Halloween](../../cobblemon/pokemon/halloween-2026.md), de l'[événement Halloween](../evenements/halloween.md).
+{% hint style="info" %}
+Pendant un **événement**, une rareté spéciale s'ajoute à la liste avec ses propres boss et son butin. Elle réduit d'autant la part des autres raretés, et ses boss **ne se capturent pas**.
+{% endhint %}
 
 Les boss Méga, Dynamax et Téracristal utilisent réellement leur mécanique en combat : attends-toi à voir la barre de vie remonter d'un coup.
 
@@ -69,12 +69,6 @@ Après ta victoire, ta chance d'attraper le boss dépend de sa rareté. Voici le
 | Légendaire | 3 % | 6 % |
 | Légendaire Méga | 3 % | 6 % |
 | **Téracristal** | **4 %** | **8 %** |
-| Éclipse | — | — |
-| Halloween | — | — |
-
-{% hint style="danger" %}
-Les boss **Éclipse** et **Halloween** ne se capturent pas : tu les combats pour leurs récompenses uniquement.
-{% endhint %}
 
 {% hint style="warning" %}
 Ce sont des chances par **tentative**, et tu en as 3. Aucune capture n'est garantie, même sur un Légendaire.
@@ -108,12 +102,8 @@ Chaque victoire donne **systématiquement** de l'XP Dresseur et des PokéCoins :
 | Téracristal | 300 | 5 000 |
 | Motisma | 330 | 5 000 |
 | Dynamax | 360 | 5 000 |
-| **Éclipse** | 260 | 7 500 |
-| **Halloween** | 260 | 7 500 |
 | Légendaire | 500 | 20 000 |
 | **Légendaire Méga** | **650** | **20 000** |
-
-Un boss **Éclipse** vaincu rapporte en plus **1 Monnaie Éclipse**, un boss **Halloween** **1 Monnaie Halloween**.
 
 ### Butin aléatoire
 
@@ -148,24 +138,6 @@ Chaque ligne est tirée indépendamment : tu peux repartir avec plusieurs objets
 | 5 % | 1 Item Légendaire aléatoire |
 | 5 % | 1 Plaque Zap |
 | 5 % | 1 Plaque Terreur |
-| 1 % | 1 Œuf Légendaire |
-
-</details>
-
-<details>
-
-<summary>Boss Éclipse et Halloween</summary>
-
-| Chance | Récompense |
-| ------ | --------------------------- |
-| 65 % | 1 CT aléatoire |
-| 55 % | 1 Ticket Safari |
-| 45 % | 1 Œuf Pokémon |
-| 40 % | 1 Méga Gems aléatoire (et 5 % d'en obtenir une seconde) |
-| 10 % | 1 Œuf Céleste |
-| 9 % | 1 Œuf Shiny |
-| 5 % | 1 Parchemin de quête Rare |
-| 3 % | 1 Item Légendaire aléatoire |
 | 1 % | 1 Œuf Légendaire |
 
 </details>
