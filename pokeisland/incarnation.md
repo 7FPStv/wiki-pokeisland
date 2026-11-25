@@ -105,10 +105,43 @@ Seul ou jusqu'à **4 joueurs** contre les ennemis du jeu. Plus le groupe est gra
 | 💗 **Escorte** | Mener Leveinard au bout de la forêt, à travers cinq embuscades. | Leveinard K.O. = partie perdue. |
 | 🎓 **Tutoriel** | Apprendre les commandes, seul. | Rien à perdre. |
 
-* **Vagues** : un étage sur trois apporte un **événement** (ennemis rapides, colosses, horde, pluie ou canicule).
+* **Vagues** : un étage sur trois apporte un **événement** (ennemis rapides, colosses, horde, pluie ou canicule). Passé l'étage 10, des **malédictions** s'accumulent et les chefs changent de phase (voir plus bas).
 * **Donjon** : une version longue à six salles cache **trois salles secrètes**, derrière des murs qu'une attaque du bon type peut briser.
 * **Cristal** : les ennemis ne se détournent du cristal que pour un héros tout proche. Barre-leur la route.
 * **Escorte** : Leveinard n'avance que si un héros reste près de lui.
+
+### Les malédictions des Vagues
+
+Passé l'étage 10, les Vagues se corsent. Après chaque chef vaincu, à partir de celui de l'étage 10, une **malédiction** tombe et reste **jusqu'à la fin de la partie**. Elles s'additionnent : à l'étage 50, les huit sont actives. Une fois les huit tombées, elles reviennent une par une au **rang II**, plus fortes.
+
+L'ordre change à chaque partie. Une nouvelle malédiction est annoncée à l'écran et dans le tchat, et la liste reste affichée dans le bandeau entre deux vagues.
+
+| Malédiction | Effet |
+| --- | --- |
+| 💣 **Instables** | À leur mort, les ennemis laissent une zone au sol qui explose un instant plus tard. Sors-en vite. |
+| 😡 **Enragés** | Sous 30 % de vie, un ennemi devient furieux : plus rapide, il frappe plus fort et plus souvent. |
+| ☠ **Venimeux** | Leurs coups t'empoisonnent quelques secondes. |
+| 🩸 **Voraces** | Chaque coup qui te touche les soigne. |
+| 🧬 **Prolifiques** | Certains se divisent en deux petits ennemis à leur mort. |
+| 👣 **Traqueurs** | Tous les ennemis courent plus vite. |
+| 🥀 **Usure** | Presque plus de soin entre les étages, et on revient plus faible après être tombé. |
+| 👑 **Meneurs** | Une élite de plus dans chaque vague. |
+
+Enragés, Voraces, Instables et Prolifiques ne touchent pas les mini-boss ni les boss.
+
+{% hint style="info" %}
+Le **bouclier** pare presque entièrement les explosions des Instables et le poison des Venimeux.
+{% endhint %}
+
+### Les chefs à phases
+
+Les mini-boss et les boss changent de rythme en perdant leur vie : **deux phases** pour un mini-boss (à 50 % de vie), **trois** pour un boss (à 66 % et 33 %). À chaque nouvelle phase, le chef rugit et **appelle des renforts** autour de lui.
+
+Les chefs frappent aussi le sol. Des **cercles rouges** apparaissent d'abord (autour du chef, sous chaque héros, ou les deux), puis la frappe tombe un peu plus d'une seconde plus tard : sors du cercle ou esquive au bon moment. Plus la phase avance, plus les frappes se rapprochent. Un chef vaincu pendant l'annonce ne frappe pas.
+
+{% hint style="info" %}
+Au **niveau 100**, ton Pokémon ne gagne plus de niveau : chaque chef vaincu t'offre alors une amélioration.
+{% endhint %}
 
 ### Modes compétitifs
 
