@@ -49,6 +49,7 @@
   * [Boss](pokeisland/evenements/boss.md)
   * [Piñata](pokeisland/evenements/pinata.md)
   * [Halloween](pokeisland/evenements/halloween.md)
+  * [Sapin Doré](pokeisland/evenements/sapin-dore.md)
 * [Chasse](pokeisland/chasse.md)
 * [Pêche](pokeisland/peche.md)
 * [Energie](pokeisland/energie.md)
@@ -63,6 +64,7 @@
 * [Récompenses Pokédex](pokeisland/recompenses-pokedex.md)
 * [Classements](pokeisland/classements.md)
 * [Balise d'arènes](pokeisland/balise.md)
+* [Arènes de Champions](pokeisland/arenes-joueurs.md)
 * [Boutique](pokeisland/boutique.md)
 
 ## Cobblemon
