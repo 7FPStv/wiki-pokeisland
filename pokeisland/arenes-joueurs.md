@@ -1,57 +1,125 @@
 ---
 description: >-
-  Deviens champion d'arène et défends ton gym, ou pars défier ceux des autres.
-  Ici, ce sont les joueurs qui tiennent les arènes.
+  Dix-huit arènes de type tenues par des joueurs : défie leur Champion avec un
+  Ticket d'Arène, gagne son badge, ou deviens toi-même Champion.
 icon: shield-halved
 ---
 
-# Arènes joueurs
+# Arènes de Champions
 
-À côté des [arènes du PokéWorld](pokeworld/arenes.md) tenues par des PNJ, certaines arènes sont gérées **par les joueurs eux-mêmes**.
+À côté des [arènes du PokéWorld](pokeworld/arenes.md) tenues par des PNJ, PokeIsland a **18 arènes de type**, chacune confiée à un **joueur** : son **Champion**. Tu le défies en vrai combat joueur contre joueur, et une victoire te rapporte le **badge** du type et ses récompenses.
+
+Tout part de deux commandes : **`/arene`** pour voir les arènes, **`/champion <pseudo>`** pour défier un Champion.
 
 {% hint style="info" %}
-Tu cherches les arènes à capturer ? Elles ont leur propre page : [**Balise d'arènes**](balise.md).
+Tu cherches les arènes à capturer au spawn ? Elles ont leur propre page : [**Balise d'arènes**](balise.md).
 {% endhint %}
 
 ***
 
-## Les arènes de champions
+## Le menu `/arene`
 
-Ces arènes sont confiées à un **joueur champion**, choisi par le staff. C'est lui qui décide quand son arène est ouverte, et c'est lui que les autres viennent défier. `/arene`
+Le menu affiche les 18 arènes. Chaque carte porte le type, le pseudo du Champion et une pastille d'état :
 
-### Les arènes disponibles
+| Pastille | Ce que ça veut dire |
+| --- | --- |
+| 🟢 **OUVERTE** | Le Champion accepte les défis. |
+| 🔴 **FERMÉE** | Le Champion ne prend pas de défi pour le moment. |
+| ⚪ **SANS CHAMPION** | L'arène n'a pas encore de Champion. |
 
-| Arène | Type |
-| ---------------- | -------- |
-| Arène Feu | Feu |
-| Arène Eau | Eau |
-| Arène Plante | Plante |
-| Arène Dragon | Dragon |
+Clique sur une arène pour ouvrir sa **fiche** :
 
-Le menu `/arene` t'indique en un coup d'œil lesquelles sont **ouvertes** (pastille verte) et lesquelles sont **fermées** (pastille rouge).
+* son **Champion** et les **récompenses** de l'arène ;
+* le **bilan** du Champion : combats, victoires, défaites, série en cours ;
+* le **classement** des arènes, de la mieux défendue à la moins bien défendue ;
+* le bouton **ME TÉLÉPORTER**, qui t'emmène à l'arène.
 
-### Côté challenger
+Le bouton **MES BADGES** montre les 18 badges, et ceux que tu as déjà gagnés.
 
-1. Ouvre `/arene` et repère une arène ouverte.
-2. Va défier son champion.
-3. En cas de victoire, tu reçois la récompense de l'arène — **une seule fois par arène**.
+***
 
-Exemple pour l'**Arène Feu** : 5 000 PokéCoins, 200 XP Dresseur, de la Poudre Flamme, des Boules de Feu, et une annonce à tout le serveur.
+## Défier un Champion
+
+### Ce qu'il te faut
+
+* un **Ticket d'Arène** dans ton inventaire : il s'achète au [Marchand Shop](economie/marchand-shop.md) (`/shop`), catégorie **Pierres & Held Item** ;
+* une arène **ouverte**, et son Champion **connecté** ;
+* une équipe qui respecte les règles ci-dessous.
+
+### Les règles d'équipe
+
+| Règle | Limite |
+| --- | --- |
+| Pokémon tenant une **Méga-Gemme** | **1** au plus |
+| **Légendaires, fabuleux, Paradoxes, Ultra-Chimères et fusions** | **1** au plus, toutes catégories confondues |
+
+Le combat se joue en **solo** (un Pokémon contre un). Les deux équipes sont **soignées** avant le combat.
+
+### Le déroulement
+
+1. Tape **`/champion <pseudo>`** avec le pseudo du Champion. Un menu te présente le défi : confirme.
+2. Le Champion a **60 secondes** pour accepter ou refuser.
+3. S'il accepte, ton **Ticket d'Arène est pris**, vous êtes tous les deux envoyés dans l'arène, et le combat démarre tout seul.
+4. Si tu gagnes, ta victoire est **validée automatiquement** : badge et récompenses arrivent tout de suite.
 
 {% hint style="success" %}
-**Battre les quatre arènes** débloque un bonus de complétion : **50 000 PokéCoins**, 1 000 XP Dresseur, une Étoile du Nether, le grade **Maître d'arène**, et une annonce à tout le serveur.
+Si le Champion **refuse** ou **ne répond pas à temps**, ton ticket n'est **pas** pris.
 {% endhint %}
 
-### Côté champion
+{% hint style="warning" %}
+**Quitter le combat, c'est le perdre.** Se déconnecter ou abandonner en plein défi compte comme une défaite, pour le joueur comme pour le Champion. Si tu perds, le ticket est perdu : il faut en racheter un au `/shop` pour retenter.
+{% endhint %}
 
-Si tu es champion d'une arène, tu peux :
+Si le combat s'arrête sans qu'aucun des deux joueurs l'ait coupé, le défi est annulé : personne ne perd et ton ticket t'est rendu.
 
-* **ouvrir et fermer** ton arène quand tu veux,
-* définir le **point d'apparition** des challengers,
-* **valider** une victoire de challenger.
+***
+
+## Les récompenses
+
+Chaque arène donne ses récompenses **une seule fois par joueur**. Les 18 arènes donnent le **badge** de leur type et **1 Clé de la Box** de ce type. Quatorze d'entre elles donnent aussi un **Pokémon Champion** du type.
+
+| Arène | Pokémon Champion offert |
+| --- | --- |
+| Normal | Lockpin |
+| Feu | Pyrax |
+| Eau | Amphinobi |
+| Plante | — |
+| Électrik | Raichu d'Alola |
+| Glace | Feunard d'Alola |
+| Combat | Braségali |
+| Poison | — |
+| Sol | Ursaking Lune Vermeille |
+| Vol | Étouraptor |
+| Psy | Gardevoir |
+| Insecte | — |
+| Roche | — |
+| Spectre | Malvalame |
+| Dragon | Tranchodon |
+| Ténèbres | Clamiral d'Hisui |
+| Acier | Métalosse |
+| Fée | Azumarill |
 
 {% hint style="info" %}
-Les arènes de champions sont **synchronisées entre les serveurs** : ton statut de champion et l'état de ton arène te suivent partout.
+Ces badges ne sont pas ceux des arènes PNJ du PokéWorld : ils ont leur propre collection, visible par **MES BADGES** dans `/arene`. Pour les autres, voir [Badges](badges.md).
+{% endhint %}
+
+***
+
+## Être Champion
+
+Les Champions sont **choisis par le staff**, sur candidature. Il y a **un Champion par type**.
+
+Depuis `/arene`, un Champion ouvre le menu de gestion de son arène. Il peut :
+
+* **ouvrir et fermer** son arène quand il veut ;
+* poser le **point d'arrivée** des visiteurs ;
+* poser les **deux places de combat**, celle du Champion et celle du joueur (30 blocs d'écart au plus) ;
+* suivre ses **derniers combats** et la liste des joueurs qui l'ont battu.
+
+Quand un joueur le défie, le Champion reçoit un message **[DÉFI]** à cliquer (ou `/champion voir`) pour accepter ou refuser. Après le combat, il garde le **Ticket d'Arène utilisé** du challenger en souvenir : ce ticket ne permet plus de défier personne.
+
+{% hint style="warning" %}
+Une victoire ne se valide **plus à la main** : elle passe forcément par un défi `/champion`.
 {% endhint %}
 
 ***
@@ -59,6 +127,7 @@ Les arènes de champions sont **synchronisées entre les serveurs** : ton statut
 ## Commandes
 
 | Commande | Effet |
-| --------- | ---------------------------- |
-| `/arene` | Menu des arènes de champions |
-| `/badges` | Tes badges obtenus |
+| --- | --- |
+| `/arene` | Menu des arènes : liste, fiches, classement, badges |
+| `/champion <pseudo>` | Défier un Champion d'Arène |
+| `/champion voir` | Champion : répondre au défi en attente |

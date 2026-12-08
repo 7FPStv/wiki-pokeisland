@@ -34,3 +34,11 @@ Seize Pokémon en costume, des mini-boss d'Halloween, une Box à ouvrir avec des
 {% content-ref url="halloween.md" %}
 [halloween.md](halloween.md)
 {% endcontent-ref %}
+
+## Sapin Doré
+
+Un sapin en or à poser chez toi : un cadeau chaque jour à minuit, jusqu'au 31 décembre.
+
+{% content-ref url="sapin-dore.md" %}
+[sapin-dore.md](sapin-dore.md)
+{% endcontent-ref %}
