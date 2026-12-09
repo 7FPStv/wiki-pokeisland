@@ -56,6 +56,8 @@ Le bouton **MES BADGES** montre les 18 badges, et ceux que tu as déjà gagnés.
 
 Les **légendaires Uber** sont les légendaires « restreints » : Mewtwo, Lugia, Ho-Oh, Kyogre, Groudon, Rayquaza, Dialga, Palkia, Giratina, Reshiram, Zekrom, Kyurem, Xerneas, Yveltal, Zygarde, Cosmog, Cosmovum, Solgaleo, Lunala, Necrozma, Zacian, Zamazenta, Éthernatos, Sylveroy, Koraidon, Miraidon et Terapagos. Un seul d'entre eux dans ton équipe et le défi est refusé.
 
+L'interdiction des légendaires Uber vaut **aussi pour le Champion** : il ne peut pas accepter un défi tant qu'il en a un dans son équipe.
+
 Le combat se joue en **solo** (un Pokémon contre un). Les deux équipes sont **soignées** avant le combat.
 
 ### Le déroulement
