@@ -51,7 +51,10 @@ Le bouton **MES BADGES** montre les 18 badges, et ceux que tu as déjà gagnés.
 | Règle | Limite |
 | --- | --- |
 | Pokémon tenant une **Méga-Gemme** | **1** au plus |
-| **Légendaires, fabuleux, Paradoxes, Ultra-Chimères et fusions** | **1** au plus, toutes catégories confondues |
+| **Légendaires Uber** | **Interdits** |
+| Autres **légendaires, fabuleux, Paradoxes, Ultra-Chimères et fusions** | **1** au plus, toutes catégories confondues |
+
+Les **légendaires Uber** sont les légendaires « restreints » : Mewtwo, Lugia, Ho-Oh, Kyogre, Groudon, Rayquaza, Dialga, Palkia, Giratina, Reshiram, Zekrom, Kyurem, Xerneas, Yveltal, Zygarde, Cosmog, Cosmovum, Solgaleo, Lunala, Necrozma, Zacian, Zamazenta, Éthernatos, Sylveroy, Koraidon, Miraidon et Terapagos. Un seul d'entre eux dans ton équipe et le défi est refusé.
 
 Le combat se joue en **solo** (un Pokémon contre un). Les deux équipes sont **soignées** avant le combat.
 
