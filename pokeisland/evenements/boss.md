@@ -1,103 +1,142 @@
 ---
 description: >-
-  Chaque soir à 20h, un boss légendaire apparaît. Toute la communauté tape sur la
-  même barre de vie — et le classement des dégâts décide des récompenses.
+  Chaque soir à 20h, un boss légendaire apparaît pour 10 minutes. Il ne meurt
+  pas : toute la communauté cumule ses dégâts pour franchir des paliers, et
+  chaque palier atteint récompense tout le monde.
 icon: dragon
 ---
 
 # Boss
 
-Tous les jours à **20h00**, un **boss de raid légendaire** apparaît dans l'arène de raid, au **Spawn**. Sa barre de vie est **commune à tous les joueurs** : chaque coup porté descend la même jauge. `/raid`
+Tous les jours à **20h00**, un **boss de raid légendaire** apparaît dans l'arène de raid, au **Spawn**, pour **10 minutes**. C'est la **Course aux paliers** : le boss ne peut pas être vaincu, et tous les dégâts des joueurs s'additionnent pour faire monter le **palier du serveur**. `/raid`
 
 ***
 
 ## Comment on combat le boss
 
-Tu **fais un clic droit sur le boss** pour lancer **ton propre combat Cobblemon** contre une copie de lui.
+Rends-toi au **Spawn** et tape `/raid fight` pour lancer **ton propre combat Cobblemon** contre une copie du boss.
 
-* Tout le monde peut combattre **en parallèle** : tu n'attends pas ton tour.
-* Chaque PV que tu retires à ta copie est converti en dégâts sur la **barre de vie globale**.
-* Les dégâts de tous les joueurs s'additionnent.
+* Tout le monde combat **en parallèle** : tu n'attends pas ton tour.
+* Chaque PV que tu retires à ta copie s'ajoute au **total du serveur**.
+* Une **barre** en haut de ton écran affiche le palier en cours, la progression vers le suivant et le temps restant.
 
-Une **boss bar** en haut de ton écran et un **hologramme** au-dessus du boss t'affichent les PV restants en temps réel. Une actionbar te rappelle tes dégâts personnels à chaque coup.
-
-Le raid dure au maximum **1 heure**. Des annonces tombent à 75 %, 50 % et 25 % de la vie restante.
-
-Le boss ne peut **ni se soigner ni se sacrifier** : les capacités de soin (Soin, Repos, Vœu…) et d'autodestruction (Explosion, Requiem, Prélèvem. Destin…) lui sont retirées.
+Le boss ne peut **ni se soigner ni se sacrifier**, et certaines capacités sont retirées à ton équipe le temps du combat (K.O. en un coup, dégâts proportionnels aux PV…).
 
 ***
 
-## Le boss du soir
+## Les paliers
 
-Le boss de 20h est **toujours un Légendaire**, tiré au hasard parmi : Rayquaza, Groudon, Kyogre, Mewtwo, Dialga, Palkia, Giratina, Lugia, Ho-Oh, Zekrom, Reshiram, Kyurem, Arceus, Darkrai et Mew.
+Il y a **10 paliers**. Le seuil de chacun dépend du **nombre de participants** : plus vous êtes nombreux, plus il faut de dégâts, pour que l'effort par joueur reste le même.
 
-Il a environ **500 000 PV** pour un raid en solo, et la barre grossit de **2 % par joueur supplémentaire** qui participe.
+| Palier | Dégâts par participant |
+| :----: | :--------------------: |
+| 1 | 2 000 |
+| 2 | 4 000 |
+| 3 | 6 500 |
+| 4 | 9 000 |
+| 5 | 12 000 |
+| 6 | 15 000 |
+| 7 | 18 500 |
+| 8 | 22 000 |
+| 9 | 26 000 |
+| 10 | 30 000 |
+
+Un palier atteint est **acquis** : il ne redescend pas si d'autres joueurs arrivent en cours de raid. Au-delà du palier 10, le serveur continue de monter en **paliers prestige** : plus de lots, mais le **record du serveur** grimpe.
+
+{% hint style="info" %}
+Ces seuils peuvent être ajustés au fil des soirs.
+{% endhint %}
+
+***
+
+## Le déroulé des 10 minutes
+
+| Moment | Ce qui se passe |
+| ------ | --------------- |
+| **15 min avant** | La **faiblesse du jour** est annoncée |
+| **3:00 et 6:00** | Le boss lève un **bouclier** : dégâts divisés par 2 tant qu'il tient |
+| **2 dernières minutes** | **Frénésie** : tous les dégâts ×1,5 |
+
+### Faiblesse du jour
+
+Chaque jour, un **type** est tiré, le même pour tout le monde. Un Pokémon de ce type au combat inflige **+25 % de dégâts**. Pense à adapter ton équipe avant 20h.
+
+### Boucliers
+
+Un bouclier se brise dès que le serveur a infligé assez de dégâts (**400 par participant**), ou tombe de lui-même au bout de **60 secondes**. Frappez tous ensemble pour le casser vite.
 
 ***
 
 ## Récompenses
 
-**Il suffit d'infliger des dégâts** au boss pour être compté comme participant, peu importe combien.
+**Tous les participants** reçoivent les lots de **chaque palier atteint** : ils se cumulent. Pour y avoir droit, il suffit d'avoir infligé au moins **100 dégâts**.
 
-### Classement des dégâts
+Le classement des dégâts reste visible dans `/raid`, mais il est **honorifique** : il ne donne plus de lot.
 
-| Rang | Récompense |
-| ---- | ---------- |
-| 1ᵉʳ | 30 000 + 350 XP |
-| 2ᵉ | 22 000 + 260 XP |
-| 3ᵉ | 15 000 + 190 XP |
-| 4ᵉ | 10 000 |
-| 5ᵉ | 6 000 |
+### Lots par palier
 
-Montants en PokéCoins, XP de Dresseur.
+| Palier | Lots |
+| :----: | ---- |
+| 1 | 1 500 PokéCoins, 120 XP de Dresseur, 1 Box Pokémon |
+| 2 | 1 500 PokéCoins, 1 Parchemin commun |
+| 3 | 1 tirage |
+| 4 | 2 000 PokéCoins, 1 Parchemin rare |
+| 5 | 1 tirage |
+| 6 | 2 500 PokéCoins |
+| 7 | 1 tirage, 1 Cristal EV aléatoire |
+| 8 | 3 500 PokéCoins, 1 Parchemin épique |
+| 9 | 1 tirage, 1 Cristal de Niveau |
+| 10 | 1 tirage |
 
-### Participation
+### Table du tirage
 
-Tous les participants reçoivent :
+Chaque tirage donne **un seul** lot de cette table :
 
-* **3 000 PokéCoins**
-* **5 Hyper Balls**
-* **120 XP de Dresseur**
-* **1 Parchemin de quête Épique**
-* **1 Ticket Safari**
-* **1 Monnaie Éclipse**
-* et, pendant l'événement [Halloween](halloween.md), **1 Monnaie Halloween**.
+| Lot | Chance |
+| --- | :----: |
+| 2 000 PokéCoins | 41,5 % |
+| 5 000 PokéCoins | 20 % |
+| Cristal de Niveau | 14 % |
+| Cristal EV aléatoire | 12 % |
+| Œuf de type aléatoire | 3,5 % |
+| Cristal IV Parfait | 2,5 % |
+| Œuf Céleste | 2 % |
+| Œuf de type Shiny aléatoire | 1,5 % |
+| Méga Gemme aléatoire | 1,5 % |
+| Pierre Shiny | 1 % |
+| **Master Ball Shiny** | **0,5 %** |
 
-### Butin aléatoire
+***
 
-Chaque ligne de la table est tirée **indépendamment** : tu peux décrocher plusieurs objets dans le même raid, ou aucun si tu n'as pas de chance. En moyenne, ça fait environ un objet par joueur.
+## Le contrat personnel
 
-| Objet | Chance |
-| ----- | :----: |
-| 7 000 PokéCoins | 40 % |
-| 10 Hyper Balls | 20 % |
-| Cristal de Niveau | 10 % |
-| Cristal EV (chaque stat) | 2 % |
-| Cristal IV Parfait | 5 % |
-| Œuf Shiny | 3 % |
-| Œuf Céleste | 4 % |
-| Méga Gemme aléatoire | 3 % |
-| Pierre Shiny | 2 % |
-| **Master Ball** | **1,5 %** |
+En plus des paliers du serveur, tu as ton **contrat** à toi, selon tes propres dégâts pendant le raid :
+
+| Contrat | Tes dégâts | Récompense |
+| ------- | :--------: | ---------- |
+| Bronze | 6 500 | 60 XP de Dresseur |
+| Argent | 15 000 | 60 XP de Dresseur |
+| Or | 26 000 | 80 XP de Dresseur |
+
+***
+
+## Le boss de la semaine
+
+Le boss est le **même Légendaire du lundi au dimanche**, puis il change.
+
+Une **jauge de la semaine** compte tous les paliers atteints par le serveur, soir après soir. Si elle atteint **35 paliers** le dimanche, chaque joueur ayant participé à **au moins 3 raids** dans la semaine gagne **1 tirage bonus**.
 
 ***
 
 ## La Potion de Raid
 
-Les **3 meilleurs joueurs** au classement des dégâts reçoivent une **Potion de Raid**. Un clic droit dessus te donne une chance d'**obtenir le boss** : **5 %** pour le 1ᵉʳ, **4 %** pour le 2ᵉ, **3 %** pour le 3ᵉ. Elle ne s'utilise qu'une fois.
-
-Les autres participants ont **1 %** de chance de recevoir eux aussi une Potion de Raid, avec **2,5 %** de chance d'obtenir le boss.
-
-{% hint style="info" %}
-La barre de vie étant commune, le joueur qui la met à zéro déclenche la fin **pour tout le monde**. Les récompenses suivent le classement **global** des dégâts.
-{% endhint %}
+À partir du **palier 6**, chaque participant a une petite chance de recevoir une **Potion de Raid** : **0,3 %** au palier 6, **0,4 %** au palier 8, **0,6 %** au palier 10. Un clic droit dessus te donne une chance d'**obtenir le boss**. Elle ne s'utilise qu'une fois.
 
 ***
 
 ## Commandes
 
 | Commande | Effet |
-| --------------- | ------------------------------- |
-| `/raid` | Informations sur le raid en cours |
-| `/raid top` | Classement des dégâts |
-| `/raid history` | Historique des raids passés |
+| ------------- | --------------------------------------------------------------- |
+| `/raid` | Le menu du raid : état, paliers et lots, classement, historique |
+| `/raid fight` | Lancer ton combat contre le boss (au Spawn, pendant le raid) |
