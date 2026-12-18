@@ -11,6 +11,14 @@ Les événements sont des rendez-vous où **tout le serveur tape sur la même ci
 
 ***
 
+## Le calendrier
+
+`/calendrier` (ou `/event`) affiche tous les événements du serveur : les grandes affiches du jour avec leurs horaires, et une vue du **mois** pour voir venir la suite. Clique sur un jour pour le détail.
+
+Les événements ajoutés par l'équipe y apparaissent aussi, avec un rappel dans le tchat **10 minutes avant** le début.
+
+***
+
 ## Boss
 
 Chaque soir à 20h, un boss légendaire apparaît au Spawn. Sa barre de vie est commune à tous les joueurs, et le classement des dégâts décide des récompenses.

@@ -11,21 +11,25 @@ Le **Ranked** est le mode compétitif du serveur. Tu rejoins une file d'attente,
 
 ***
 
-## Les trois files
+## Les files
 
-| File | Commande | Classé ? | Restrictions d'équipe |
+| File | Commande | Classé ? | Ton équipe |
 | ------------- | ------------ | -------- | --------------------- |
-| **Ranked** | `/ranked` | Oui (ELO) | Oui |
-| **Random** | `/unranked` | ELO Random à part | Équipe tirée au sort |
-| **Libre** | `/free` ou `/libre` | Non | **Non** |
+| **Ranked** (Random) | `/ranked join` | **Oui : c'est elle qui donne ton rang** | Tirée au sort |
+| **Smogon 1v1** | `/ranked smogon` ou `/unranked join` | ELO Smogon à part | La tienne, règles Smogon |
+| **Libre** | `/free` ou `/libre` | Non | La tienne, **sans règle** |
 
-Ranked, Unranked et Libre existent aussi en **2v2** (combats Doubles), avec un ELO séparé du 1v1. En **1v1**, l'Unranked est remplacé par le **Random**.
+Ranked, Unranked et Libre existent aussi en **2v2** (combats Doubles, avec ton équipe), et le 2v2 a son propre ELO.
+
+{% hint style="info" %}
+**Mise à jour du 19 décembre 2026** : le classé principal se joue désormais en **Random**. Ton ELO Random devient ton ELO de Ranked : c'est lui qui donne ton rang, ta place au classement, les récompenses de saison et les articles débloqués dans la boutique. Ton ancien ELO 1v1 n'est pas perdu : il devient ton **ELO Smogon**.
+{% endhint %}
 
 ***
 
 ## Le mode Random
 
-Depuis le 30 octobre 2026, le **Random** remplace l'Unranked 1v1. Tu ne combats **pas** avec tes Pokémon : chacun reçoit une offre tirée au sort et compose son équipe.
+Le **Ranked** se joue en **Random**. Tu ne combats **pas** avec tes Pokémon : chacun reçoit une offre tirée au sort et compose son équipe.
 
 * **Draft** : choisis **6 Pokémon parmi 12** en **90 secondes**. Le premier choisi mène. Si le temps est écoulé, l'équipe est complétée au hasard.
 * Les Pokémon sont des **locations** équilibrées : sets *Random Battle* de Showdown sur les **1 025 espèces**, avec des niveaux ajustés pour que tout se vaille.
@@ -33,9 +37,7 @@ Depuis le 30 octobre 2026, le **Random** remplace l'Unranked 1v1. Tu ne combats 
 * Très rarement (**0,5 %** par place), une **fusion** custom apparaît dans l'offre…
 * Les joueurs sont **figés** pendant le match.
 * Aucun de tes Pokémon n'est utilisé ni donné : l'équipe n'existe que le temps du combat. Les **objets du sac** sont bloqués, comme en Ranked.
-* Classement à part : `/toprank random`. Revois ton équipe avec `/ranked equipe`.
-
-Le Random rapporte la même monnaie que l'ancien Unranked : **3 unranked** par victoire, **1** par défaite.
+* Revois ton équipe avec `/ranked equipe`.
 
 {% hint style="info" %}
 La file est **partagée sur tout le réseau**. Tu peux faire la queue depuis n'importe quel serveur : tu seras transféré vers le serveur des arènes, puis renvoyé chez toi à la fin du match.
@@ -55,8 +57,8 @@ La file est **partagée sur tout le réseau**. Tu peux faire la queue depuis n'i
 | 120 s | ± 350 |
 | 240 s | n'importe qui |
 
-3. Adversaire trouvé : **5 secondes** de compte à rebours, puis téléportation en arène.
-4. **Team Preview** : tu vois l'équipe adverse et ses talents avant de jouer.
+3. Adversaire trouvé : vous êtes téléportés en arène (et vous composez votre équipe, en Random).
+4. **Pokémon de départ** : vous avez **30 secondes** pour regarder l'équipe adverse (talent, objet, nature) et choisir qui ouvre le combat, deux Pokémon en 2v2. Un clic suffit. Sans choix, c'est l'ordre de ton équipe.
 5. Le combat se joue en **GEN 9 Singles** (Doubles en 2v2), tous les Pokémon ramenés au **niveau 100**, sauf en Random, où chaque espèce garde son niveau d'équilibrage.
 6. À la fin, tu es renvoyé là où tu étais.
 
@@ -92,9 +94,9 @@ Les passages de rang à partir de **Master** sont annoncés à tout le serveur.
 
 ***
 
-## Les règles (Ranked et Unranked)
+## Les règles (Smogon, Ranked 2v2 et Unranked)
 
-Le Ranked suit les règles de **Smogon**, la référence du Pokémon compétitif (format *National Dex OU*), avec quelques ajustements propres à PokeIsland. Elles s'appliquent au **Ranked et à l'Unranked**, en 1v1 comme en 2v2.
+Le mode Random n'a pas de règle d'équipe : elle est tirée au sort. Les modes où tu joues **ton équipe** suivent les règles de **Smogon**, la référence du Pokémon compétitif (format *National Dex OU*), avec quelques ajustements propres à PokeIsland. Elles s'appliquent au **Smogon 1v1**, au **Ranked 2v2** et à l'**Unranked 2v2**.
 
 {% hint style="info" %}
 **Mise à jour du 3 octobre 2026** : Terapagos, Gromago, Scalpereur, Courrousinge, Melmetal, Munja et Regieleki sont **débannis**. Darkrai, Rugit-Lune et Feu-Perçant sont **bannis**, ainsi que Poing de Colère, Griffes Funestes, Acupression et une nouvelle liste de Méga-évolutions. L'Unranked applique désormais les mêmes règles que le Ranked.
@@ -163,7 +165,7 @@ Méga-Alakazam, Méga-Tortank, Méga-Braségali, Méga-Ectoplasma, Méga-Kangour
 | **Talents** | Marque Ombre, Piège Sable, Lunatique, Rassemblement, Voile Sable, Rideau Neige |
 
 {% hint style="info" %}
-L'**Unranked** applique les **mêmes règles** que le Ranked, sans ELO en jeu. Seule la file **Libre** (`/free`) n'applique **rien du tout**. C'est là que tu testes tes fusions et tes équipes farfelues.
+Seule la file **Libre** (`/free`) n'applique **rien du tout**. C'est là que tu testes tes fusions et tes équipes farfelues.
 {% endhint %}
 
 ***
@@ -178,7 +180,7 @@ Le Ranked fonctionne par **saisons**. À la fin de chaque saison :
 Tu gardes donc une partie de ton avance, sans repartir de zéro.
 
 {% hint style="warning" %}
-Entre deux saisons, la file **Ranked est fermée**. Unranked et Libre restent ouvertes.
+Entre deux saisons, les files **Ranked (Random) et Ranked 2v2 sont fermées**. Smogon, Unranked et Libre restent ouvertes. L'ELO Smogon, lui, n'est **pas remis à zéro**.
 {% endhint %}
 
 ***
@@ -198,8 +200,8 @@ Les combats te rapportent deux monnaies : **ranked** et **unranked**. Elles s'é
 
 | File | Victoire | Défaite |
 | ---- | -------- | ------- |
-| **Ranked** (1v1 et 2v2) | 3 ranked + 25 XP Dresseur | 1 ranked + 10 XP Dresseur (1v1) |
-| **Random** et **Libre** | 3 unranked | 1 unranked |
+| **Ranked** (Random et 2v2) | 3 ranked + 25 XP Dresseur | 1 ranked + 10 XP Dresseur (1v1) |
+| **Smogon 1v1**, **Unranked 2v2** et **Libre** | 3 unranked | 1 unranked |
 
 Certains articles sont **verrouillés par rang** et **limités en quantité** :
 
@@ -232,13 +234,15 @@ Les limites sont **cumulatives** : monter de rang débloque des achats suppléme
 
 | Commande | Effet |
 | --------------- | ------------------------------------- |
-| `/ranked` | Menu et file classée |
-| `/unranked` | File Random (équipe tirée au sort) |
+| `/ranked` | Menu du Ranked |
+| `/ranked join` | File classée (Random, équipe tirée au sort) |
+| `/ranked smogon` | File Smogon 1v1 (ton équipe) |
+| `/ranked depart` | Rouvrir le choix du Pokémon de départ |
 | `/ranked equipe` | Ton équipe Random en cours |
 | `/free` | File libre (sans restrictions) |
 | `/rank [joueur]` | Ton rang ou celui d'un autre |
 | `/toprank` | Classement des meilleurs joueurs |
-| `/toprank random` | Classement du mode Random |
+| `/toprank smogon` | Classement du Smogon 1v1 |
 
 {% hint style="danger" %}
 Taper `/endbattle` ou `/forfeit` pendant un match compte comme un **abandon** : tu es déclaré perdant.

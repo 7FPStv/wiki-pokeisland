@@ -130,7 +130,7 @@ Une **jauge de la semaine** compte tous les paliers atteints par le serveur, soi
 
 ## La Potion de Raid
 
-À partir du **palier 6**, chaque participant a une petite chance de recevoir une **Potion de Raid** : **0,3 %** au palier 6, **0,4 %** au palier 8, **0,6 %** au palier 10. Un clic droit dessus te donne une chance d'**obtenir le boss**. Elle ne s'utilise qu'une fois.
+À partir du **palier 6**, **chaque participant** qui touche les lots reçoit une **Potion de Raid**. Un clic droit dessus te donne une chance d'**obtenir le boss** : **0,3 %** au palier 6, **0,4 %** au palier 8, **0,6 %** au palier 10. Elle ne s'utilise qu'une fois.
 
 ***
 

@@ -28,11 +28,12 @@ icon: terminal
 | Commande         | Effet                                  |
 | ---------------- | -------------------------------------- |
 | `/duel <pseudo>` | Défier un joueur en [duel](duel.md)    |
-| `/ranked`        | File classée [Ranked](ranked.md)   |
-| `/unranked`      | File [Random](ranked.md#le-mode-random) (équipe tirée au sort) |
+| `/ranked`        | File classée [Ranked](ranked.md) (équipe tirée au sort) |
+| `/ranked smogon` | File [Smogon 1v1](ranked.md#les-files) (ton équipe) |
 | `/free` `/libre` | File libre, sans restrictions          |
 | `/rank [joueur]` | Rang et ELO                            |
-| `/toprank`       | Classement Ranked (`/toprank random` pour le Random) |
+| `/toprank`       | Classement Ranked (`/toprank smogon` pour le Smogon) |
+| `/calendrier`    | Les [événements](evenements/README.md) de la semaine et du mois (ou `/event`) |
 | `/tour`          | La [Tour de combat](tour-de-combat.md) |
 | `/bf`            | La [Battle Factory](battle-factory.md) |
 | `/tour shop` `/bf shop` | La [Boutique Combat](tour-de-combat.md#la-boutique-combat) (Points Combat) |
