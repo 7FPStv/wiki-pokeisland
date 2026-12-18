@@ -103,7 +103,7 @@ L'Extrême garde deux butins à part, en plus des points :
 | **Objets d'évolution** | Sucreries, pommes, Peau Métal, Améliorator, Écaille Draco, Protecteur, Théière Ébréchée… | 12 à 60 |
 | **Fossiles, œufs et raretés** | Les 15 fossiles, livres enchantés, DT aléatoire, Œuf Pokémon, Rouleaux, Méga Gemme aléatoire, Énergie Booster, Pierres Scintillantes, **Œuf Shiny** (1 800), **Œuf Céleste** (2 000) | 20 à 2 000 |
 | **Cristaux Z** | Les 35 Cristaux Z | 1 000 à 2 000 |
-| **Perles d'Arcvoir** | Les 17 Perles d'Arcvoir | 4 000 |
+| **Perles d'Arcvoir et Plaques** | Les 17 Perles d'Arcvoir, les 17 Plaques d'Arceus | 4 000 |
 
 ***
 

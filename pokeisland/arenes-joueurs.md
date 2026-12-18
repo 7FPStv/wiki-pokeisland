@@ -1,7 +1,7 @@
 ---
 description: >-
-  Dix-huit arènes de type tenues par des joueurs : défie leur Champion avec un
-  Ticket d'Arène, gagne son badge, ou deviens toi-même Champion.
+  Dix-huit arènes de type tenues par des joueurs : défie leur Champion, gagne
+  son badge, sa clé et son Pokémon, ou deviens toi-même Champion.
 icon: shield-halved
 ---
 
@@ -40,9 +40,22 @@ Le bouton **MES BADGES** montre les 18 badges, et ceux que tu as déjà gagnés.
 
 ## Défier un Champion
 
+### Les trois défis
+
+Contre chaque Champion, tu choisis ton défi dans le menu. Plus le ticket est cher, plus la victoire rapporte :
+
+| Défi | Ticket | Victoire | Après une défaite, à refaire dans |
+| --- | --- | --- | :---: |
+| **Gratuit** | aucun | le **badge** | 7 jours |
+| **Argent** | **Ticket d'Arène Argent** (50 000 $) | le **badge** et la **clé** | 3 jours |
+| **Or** | **Ticket d'Arène Or** (200 000 $) | le **badge**, la **clé** et le **Pokémon Champion** | 1 jour |
+
+Chaque défi a son propre délai, et il est compté **par Champion** : perdre le défi gratuit ne bloque ni l'Argent, ni l'Or. Un défi **gagné** est terminé : le menu affiche « Déjà gagné ».
+
+Les tickets s'achètent au [Marchand Shop](economie/marchand-shop.md) (`/shop`), catégorie **Pierres & Held Item**.
+
 ### Ce qu'il te faut
 
-* un **Ticket d'Arène** dans ton inventaire : il s'achète au [Marchand Shop](economie/marchand-shop.md) (`/shop`), catégorie **Pierres & Held Item** ;
 * une arène **ouverte**, et son Champion **connecté** ;
 * une équipe qui respecte les règles ci-dessous.
 
@@ -51,28 +64,32 @@ Le bouton **MES BADGES** montre les 18 badges, et ceux que tu as déjà gagnés.
 | Règle | Limite |
 | --- | --- |
 | Pokémon tenant une **Méga-Gemme** | **1** au plus |
-| **Légendaires Uber** | **Interdits** |
+| Pokémon de la **liste interdite** | **Aucun** |
 | Autres **légendaires, fabuleux, Paradoxes, Ultra-Chimères et fusions** | **1** au plus, toutes catégories confondues |
 
-Les **légendaires Uber** sont les légendaires « restreints » : Mewtwo, Lugia, Ho-Oh, Kyogre, Groudon, Rayquaza, Dialga, Palkia, Giratina, Reshiram, Zekrom, Kyurem, Xerneas, Yveltal, Zygarde, Cosmog, Cosmovum, Solgaleo, Lunala, Necrozma, Zacian, Zamazenta, Éthernatos, Sylveroy, Koraidon, Miraidon et Terapagos. Un seul d'entre eux dans ton équipe et le défi est refusé.
+**La liste interdite** (elle vaut aussi pour le **Champion**) :
 
-L'interdiction des légendaires Uber vaut **aussi pour le Champion** : il ne peut pas accepter un défi tant qu'il en a un dans son équipe.
+* **Toutes formes confondues** : Rayquaza, Groudon, Kyogre, Xerneas, Koraidon, Miraidon, Palkia, Lunala, Magearna, Éthernatos, Courrousinge, Cancrelove, Hydragon, Superdofin, Feu-Perçant, Serpente-Eau, Flotte-Mèche, Hotte-de-Fer, Rugit-Lune.
+* **Formes précises** : Zacian Épée Suprême (ou tenant l'Épée Rouillée), Sylveroy Cavalier d'Effroi et Cavalier du Froid, Shifours Style Poing Final, Darumacho de Galar, Deoxys Normale, Attaque et Vitesse, Kyurem Noir et Blanc, Méga-Mewtwo Y (ou Mewtwo tenant sa gemme), Necrozma Crinière du Couchant, Ailes de l'Aurore et Ultra.
+* **Munja** avec un type Téra **Électrik**.
+* Tout Pokémon **Gigamax**. Le **Dynamax** est coupé pendant le combat.
 
 Le combat se joue en **solo** (un Pokémon contre un). Les deux équipes sont **soignées** avant le combat.
 
 ### Le déroulement
 
-1. Tape **`/champion <pseudo>`** avec le pseudo du Champion. Un menu te présente le défi : confirme.
+1. Tape **`/champion <pseudo>`** avec le pseudo du Champion. Un menu te présente les trois défis : choisis le tien.
 2. Le Champion a **60 secondes** pour accepter ou refuser.
-3. S'il accepte, ton **Ticket d'Arène est pris**, vous êtes tous les deux envoyés dans l'arène, et le combat démarre tout seul.
-4. Si tu gagnes, ta victoire est **validée automatiquement** : badge et récompenses arrivent tout de suite.
+3. S'il accepte, ton **ticket est pris** et vous êtes tous les deux envoyés dans l'arène.
+4. Vous avez **30 secondes** pour choisir le **Pokémon qui ouvre le combat**. Tu vois l'équipe adverse : passe la souris sur un Pokémon pour lire son talent, son objet, sa nature, son type Téra et ses attaques. Sans choix, c'est le premier de ton équipe.
+5. Le combat démarre. Si tu gagnes, ta victoire est **validée automatiquement** : les récompenses de ton défi arrivent tout de suite.
 
 {% hint style="success" %}
 Si le Champion **refuse** ou **ne répond pas à temps**, ton ticket n'est **pas** pris.
 {% endhint %}
 
 {% hint style="warning" %}
-**Quitter le combat, c'est le perdre.** Se déconnecter ou abandonner en plein défi compte comme une défaite, pour le joueur comme pour le Champion. Si tu perds, le ticket est perdu : il faut en racheter un au `/shop` pour retenter.
+**Quitter le combat, c'est le perdre.** Se déconnecter ou abandonner en plein défi compte comme une défaite, pour le joueur comme pour le Champion. Si tu perds, le ticket est perdu : il faut attendre le délai du défi et en racheter un au `/shop` pour retenter.
 {% endhint %}
 
 Si le combat s'arrête sans qu'aucun des deux joueurs l'ait coupé, le défi est annulé : personne ne perd et ton ticket t'est rendu.
@@ -81,7 +98,7 @@ Si le combat s'arrête sans qu'aucun des deux joueurs l'ait coupé, le défi est
 
 ## Les récompenses
 
-Chaque arène donne ses récompenses **une seule fois par joueur**. Les 18 arènes donnent le **badge** de leur type et **1 Clé de la Box** de ce type. Quatorze d'entre elles donnent aussi un **Pokémon Champion** du type.
+Ce que tu gagnes dépend du défi choisi : le **badge** du type, **1 Clé de la Box** de ce type (Argent et Or) et le **Pokémon Champion** du type (Or). Quatre arènes n'ont pas de Pokémon Champion : le défi Or n'y est pas proposé.
 
 | Arène | Pokémon Champion offert |
 | --- | --- |
@@ -121,7 +138,7 @@ Depuis `/arene`, un Champion ouvre le menu de gestion de son arène. Il peut :
 * poser les **deux places de combat**, celle du Champion et celle du joueur (30 blocs d'écart au plus) ;
 * suivre ses **derniers combats** et la liste des joueurs qui l'ont battu.
 
-Quand un joueur le défie, le Champion reçoit un message **[DÉFI]** à cliquer (ou `/champion voir`) pour accepter ou refuser. Après le combat, il garde le **Ticket d'Arène utilisé** du challenger en souvenir : ce ticket ne permet plus de défier personne.
+Quand un joueur le défie, le Champion reçoit un message **[DÉFI]** à cliquer (ou `/champion voir`) pour accepter ou refuser. Après le combat, il garde le **ticket utilisé** du challenger en souvenir : ce ticket ne permet plus de défier personne.
 
 {% hint style="warning" %}
 Une victoire ne se valide **plus à la main** : elle passe forcément par un défi `/champion`.
@@ -135,4 +152,5 @@ Une victoire ne se valide **plus à la main** : elle passe forcément par un dé
 | --- | --- |
 | `/arene` | Menu des arènes : liste, fiches, classement, badges |
 | `/champion <pseudo>` | Défier un Champion d'Arène |
+| `/champion depart` | Rouvrir le choix du Pokémon de départ |
 | `/champion voir` | Champion : répondre au défi en attente |

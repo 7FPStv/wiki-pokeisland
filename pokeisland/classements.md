@@ -13,8 +13,8 @@ PokeIsland tient plusieurs classements, consultables **en commande**.
 | **Duels — Victoires** | Tes victoires en [duel](duel.md) |
 | **Duels — Argent** | Tes gains cumulés en duel |
 | **Champion** | Tes combats/victoires face à chaque champion d'arène |
-| **Ranked** | Ton ELO ([`/toprank`](ranked.md)) |
-| **Random** | Ton ELO Random ([`/toprank random`](ranked.md#le-mode-random)) |
+| **Ranked** | Ton ELO, en mode Random ([`/toprank`](ranked.md)) |
+| **Smogon** | Ton ELO Smogon 1v1 ([`/toprank smogon`](ranked.md#les-files)) |
 | **Battle Factory** | Ta meilleure série ([`/bf top`](battle-factory.md)) |
 | **Tour de combat** | Tes ascensions ([`/tour top`](tour-de-combat.md)) |
 | **Tour Infinie** | Ton meilleur étage du mois ([`/tour top infinie`](tour-de-combat.md#la-tour-infinie)) |
