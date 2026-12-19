@@ -11,6 +11,10 @@
 * [Contribuer](informations/contribuer.md)
 * [FAQ](informations/faq.md)
 
+## Mises à jour
+
+* [Mise à jour 19/12/2026](mises-a-jour/2026-12-19.md)
+
 ## Tutoriel
 
 * [Premier pas](tutoriel/premier-pas.md)
