@@ -49,6 +49,7 @@ icon: terminal
 | ------------- | --------------------------------------------------------------------------- |
 | `/raid`       | Le [Boss](evenements/boss.md) de 20h                                         |
 | `/dens`       | Progression des [Cristaux de raid](ressources/cristaux-de-raid.md)           |
+| `/orage`      | L'[Orage d'Électhor](evenements/orage-electhor.md) : prochain horaire et règles |
 | `/pinata`     | La [Piñata](evenements/pinata.md) en cours                                   |
 | `/chasse`     | La [Chasse](chasse.md) en cours                                             |
 | `/legendaire` | Chances d'apparition des [légendaires](../cobblemon/pokemon/legendaires.md) |

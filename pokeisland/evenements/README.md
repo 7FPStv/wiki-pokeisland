@@ -27,6 +27,14 @@ Chaque soir à 20h, un boss légendaire apparaît au Spawn. Sa barre de vie est 
 [boss.md](boss.md)
 {% endcontent-ref %}
 
+## Orage d'Électhor
+
+Chaque soir à 21h30, un Électhor géant plane au-dessus du puits du Spawn. Ramasse les runes, évite la foudre et remplis la jauge commune pour gagner des points Runes.
+
+{% content-ref url="orage-electhor.md" %}
+[orage-electhor.md](orage-electhor.md)
+{% endcontent-ref %}
+
 ## Piñata
 
 Un Pokémon géant entouré d'un halo arc-en-ciel se balade en jeu. Chaque coup peut faire tomber une récompense.

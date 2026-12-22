@@ -13,6 +13,7 @@
 
 ## Mises à jour
 
+* [Mise à jour 22/12/2026](mises-a-jour/2026-12-22.md)
 * [Mise à jour 19/12/2026](mises-a-jour/2026-12-19.md)
 
 ## Tutoriel
@@ -51,6 +52,7 @@
 * [Incarnation](pokeisland/incarnation.md)
 * [Événements](pokeisland/evenements/README.md)
   * [Boss](pokeisland/evenements/boss.md)
+  * [Orage d'Électhor](pokeisland/evenements/orage-electhor.md)
   * [Piñata](pokeisland/evenements/pinata.md)
   * [Halloween](pokeisland/evenements/halloween.md)
   * [Sapin Doré](pokeisland/evenements/sapin-dore.md)
