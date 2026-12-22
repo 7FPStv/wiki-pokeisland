@@ -28,7 +28,12 @@ Le marchand prend surtout des ressources de farm et récolte, par exemple :
 * verrues du Nether,
 * bambou,
 * champignons,
-* fruits et baies.
+* fruits et baies,
+* Noigrumes,
+* Poké Balls,
+* pierres d'évolution,
+* objets tenus (Eau Mystique, Graine Miracle, Aimant…),
+* diamants et éclats d'améthyste.
 
 {% hint style="warning" %}
 Les offres changent selon la quantité et le marchand du moment.
