@@ -69,12 +69,12 @@ Les tickets s'achètent au [Marchand Shop](economie/marchand-shop.md) (`/shop`),
 
 **La liste interdite** (elle vaut aussi pour le **Champion**) :
 
-* **Toutes formes confondues** : Rayquaza, Groudon, Kyogre, Xerneas, Koraidon, Miraidon, Palkia, Lunala, Magearna, Éthernatos, Courrousinge, Cancrelove, Hydragon, Superdofin, Feu-Perçant, Serpente-Eau, Flotte-Mèche, Hotte-de-Fer, Rugit-Lune.
+* **Toutes formes confondues** : Rayquaza, Groudon, Kyogre, Xerneas, Zamazenta, Koraidon, Miraidon, Palkia, Lunala, Magearna, Éthernatos, Courrousinge, Cancrelove, Hydragon, Superdofin, Feu-Perçant, Serpente-Eau, Flotte-Mèche, Hotte-de-Fer, Rugit-Lune.
 * **Formes précises** : Zacian Épée Suprême (ou tenant l'Épée Rouillée), Sylveroy Cavalier d'Effroi et Cavalier du Froid, Shifours Style Poing Final, Darumacho de Galar, Deoxys Normale, Attaque et Vitesse, Kyurem Noir et Blanc, Méga-Mewtwo Y (ou Mewtwo tenant sa gemme), Necrozma Crinière du Couchant, Ailes de l'Aurore et Ultra.
 * **Munja** avec un type Téra **Électrik**.
 * Tout Pokémon **Gigamax**. Le **Dynamax** est coupé pendant le combat.
 
-Le combat se joue en **solo** (un Pokémon contre un). Les deux équipes sont **soignées** avant le combat.
+Le combat se joue en **solo** (un Pokémon contre un), **sans objets du sac**. Les deux équipes sont **soignées** avant le combat.
 
 ### Le déroulement
 
@@ -98,7 +98,7 @@ Si le combat s'arrête sans qu'aucun des deux joueurs l'ait coupé, le défi est
 
 ## Les récompenses
 
-Ce que tu gagnes dépend du défi choisi : le **badge** du type, **1 Clé de la Box** de ce type (Argent et Or) et le **Pokémon Champion** du type (Or). Quatre arènes n'ont pas de Pokémon Champion : le défi Or n'y est pas proposé.
+Ce que tu gagnes dépend du défi choisi : le **badge** du type, **1 Clé de la [Box](box-de-type.md)** de ce type (Argent et Or) et le **Pokémon Champion** du type (Or). Quatre arènes n'ont pas de Pokémon Champion : le défi Or n'y est pas proposé.
 
 | Arène | Pokémon Champion offert |
 | --- | --- |

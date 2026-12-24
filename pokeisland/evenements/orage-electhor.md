@@ -58,7 +58,7 @@ Dépose **au moins 10 runes** pour recevoir tes points :
 * Celui qui a déposé le plus de runes reçoit en plus **10 000 PokéCoins**.
 * La jauge demande **30 runes par participant** : elle s'adapte au nombre de joueurs.
 
-Les points se dépensent dans `/runes` : **Clé Runes** à **50 points**, armures Zacian et Électhor Runes, et bien d'autres objets.
+Les points se dépensent dans `/runes` : **Clé Runes** à **50 points**, armure Électhor Runes, et bien d'autres objets. Tout est sur la page [Runes](runes.md).
 
 ***
 

@@ -13,6 +13,7 @@
 
 ## Mises à jour
 
+* [Mise à jour 25/12/2026](mises-a-jour/2026-12-25.md)
 * [Mise à jour 22/12/2026](mises-a-jour/2026-12-22.md)
 * [Mise à jour 19/12/2026](mises-a-jour/2026-12-19.md)
 
@@ -52,7 +53,9 @@
 * [Incarnation](pokeisland/incarnation.md)
 * [Événements](pokeisland/evenements/README.md)
   * [Boss](pokeisland/evenements/boss.md)
+  * [Confiserie](pokeisland/evenements/confiserie.md)
   * [Orage d'Électhor](pokeisland/evenements/orage-electhor.md)
+  * [Runes](pokeisland/evenements/runes.md)
   * [Piñata](pokeisland/evenements/pinata.md)
   * [Halloween](pokeisland/evenements/halloween.md)
   * [Sapin Doré](pokeisland/evenements/sapin-dore.md)
@@ -71,6 +74,7 @@
 * [Classements](pokeisland/classements.md)
 * [Balise d'arènes](pokeisland/balise.md)
 * [Arènes de Champions](pokeisland/arenes-joueurs.md)
+* [Box de type](pokeisland/box-de-type.md)
 * [Boutique](pokeisland/boutique.md)
 
 ## Cobblemon

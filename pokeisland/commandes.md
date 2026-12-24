@@ -50,6 +50,8 @@ icon: terminal
 | `/raid`       | Le [Boss](evenements/boss.md) de 20h                                         |
 | `/dens`       | Progression des [Cristaux de raid](ressources/cristaux-de-raid.md)           |
 | `/orage`      | L'[Orage d'Électhor](evenements/orage-electhor.md) : prochain horaire et règles |
+| `/confiserie` | L'événement [Confiserie](evenements/confiserie.md) : prochain event et boutique |
+| `/runes`      | La boutique [Runes](evenements/runes.md)                                      |
 | `/pinata`     | La [Piñata](evenements/pinata.md) en cours                                   |
 | `/chasse`     | La [Chasse](chasse.md) en cours                                             |
 | `/legendaire` | Chances d'apparition des [légendaires](../cobblemon/pokemon/legendaires.md) |

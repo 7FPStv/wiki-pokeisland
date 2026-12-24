@@ -45,7 +45,7 @@ Les Cristaux EV respectent le plafond total de **510 EV**. Tu ne peux donc pas e
 | **Master Ball Shiny** | Capture **garantie** + le Pokémon capturé est shiny |
 
 {% hint style="danger" %}
-La **Pierre Shiny** ne fonctionne **pas** sur les Légendaires, les Fabuleux, les Ultra-Chimères, les Paradoxes ni les Pokémon restreints.
+La **Pierre Shiny** ne fonctionne **pas** sur les Légendaires, les Fabuleux, les Ultra-Chimères, les Paradoxes, les Pokémon restreints ni les Pokémon qui portent un **skin d'événement** (Runes, Champion, Halloween, Confiserie…).
 
 La **Master Ball Shiny**, elle, fonctionne sur tous les Pokémon, Légendaires compris, **sauf dans les Cristaux de raid**. C'est l'un des objets les plus rares du serveur.
 {% endhint %}
