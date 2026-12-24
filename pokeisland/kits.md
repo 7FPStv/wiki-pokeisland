@@ -7,7 +7,7 @@ icon: box-open
 
 Les **kits** sont des lots d'objets que tu récupères gratuitement, à intervalle régulier. <kbd>**/kit**</kbd>
 
-La commande ouvre un menu où tu vois **tous** les kits du serveur : ceux que tu peux prendre, ceux en cooldown, et ceux que tu n'as pas encore débloqués.
+La commande ouvre un menu où tu vois **tous** les kits du serveur : ceux que tu peux prendre, ceux en cooldown, et ceux que tu n'as pas encore débloqués. Le **temps de recharge** s'affiche toujours, même sur un kit bloqué.
 
 ***
 

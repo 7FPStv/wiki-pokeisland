@@ -27,12 +27,28 @@ Chaque soir à 20h, un boss légendaire apparaît au Spawn. Sa barre de vie est 
 [boss.md](boss.md)
 {% endcontent-ref %}
 
+## Confiserie
+
+Du 25 décembre au 8 janvier, deux events par jour au Spawn, à 16h et 22h. Joue, grimpe au classement et gagne des Pokémon Confiserie.
+
+{% content-ref url="confiserie.md" %}
+[confiserie.md](confiserie.md)
+{% endcontent-ref %}
+
 ## Orage d'Électhor
 
 Chaque soir à 21h30, un Électhor géant plane au-dessus du puits du Spawn. Ramasse les runes, évite la foudre et remplis la jauge commune pour gagner des points Runes.
 
 {% content-ref url="orage-electhor.md" %}
 [orage-electhor.md](orage-electhor.md)
+{% endcontent-ref %}
+
+## Runes
+
+Des points Runes à gagner en jouant, une Box au Spawn, dix-huit Pokémon, leurs peluches et deux armures.
+
+{% content-ref url="runes.md" %}
+[runes.md](runes.md)
 {% endcontent-ref %}
 
 ## Piñata
